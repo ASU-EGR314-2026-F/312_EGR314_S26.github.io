@@ -5,9 +5,9 @@ tags:
 - tag2
 ---
 <center>
-<font size="8">Project Name<br>
+<font size="8">Pipe Inspector<br>
 <font size="5">Team 312<br>
-**Submission: month, DD, YYYY**<br>
+**Submission: December, 08, 2026**<br>
 Fall - 2026<br>
 <font size="4">Arizona State University<br>
 **EGR 314**<br>
@@ -17,9 +17,7 @@ Dajiang Suo<br>
 </center>
 
 ## Team Introduction
-> This will be updated as part of the preparation for the External Review.<br>
->    * This needs to be updated to reflect a team introduction.<br>
->    * Content should also help an unfamiliar reader navigate to areas of interest.
+> We're Team Pipe Dream, and our project is a robotic pipe inspector. This robot can fit inside pipes as small as 4 inches in diameter and use machine learning to automatically detect and photograph faults without human intervention.
 
 
 ## Team Members Datasheet links
@@ -29,4 +27,4 @@ Dajiang Suo<br>
 | Kurt Madonian                | [JohnDoe.GitHub](https://embedded-systems-design.github.io/EGR314DataSheetTemplate/) |
 | William Pheil                | link |
 | Maxim Taminang Ashu                | link |
-| Name #4                | link |
+
