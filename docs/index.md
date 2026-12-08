@@ -19,7 +19,7 @@ Dajiang Suo<br>
 ## Team Introduction
 > We're Team Pipe Dream, and our project is a robotic pipe inspector. This 4 wheeled robot can fit inside pipes as small as 4 inches in diameter and uses machine learning to automatically detect and photograph faults without human intervention.
 
-![Pipe Inspector Robot](robot.jpg)
+![Pipe Inspector Robot](assets/robot.jpg)
 
 ## Team Members Datasheet links
 
