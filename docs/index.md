@@ -21,11 +21,11 @@ Dajiang Suo<br>
 
 ![Pipe Inspector Robot](assets/robot.jpg)
 
-## Team Members Datasheet links
+## Team Members
 
-| **Team Member**        |**Ind Datasheet Links** |
-| ---------------------- | -----------------------|
-| Kurt Madonian                | [JohnDoe.GitHub](https://embedded-systems-design.github.io/EGR314DataSheetTemplate/) |
-| William Pheil                | link |
-| Maxim Taminang Ashu                | link |
+| **Team Member**        |
+| ---------------------- | 
+| Kurt Madonian                | 
+| William Pheil                |
+| Maxim Taminang Ashu           | 
 
